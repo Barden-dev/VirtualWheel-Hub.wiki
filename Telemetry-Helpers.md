@@ -6,13 +6,6 @@ In modern sim racing titles, telemetry provides a high-speed data stream represe
 
 **vWheel Hub Pro** leverages live game telemetry to drive intelligent driver assist algorithms: **Telemetry ABS**, **Traction Control (TC)**, and **Speed-Sensitive Steering**.
 
----
-
-> 📸 **Screenshot Placeholder:**
-> *Telemetry Helpers configuration cards showing ABS Helper, TC Helper, and Speed-Sensitive Steering sliders.*
-
----
-
 ## 🛑 Telemetry ABS Helper (Anti-Lock Braking)
 
 When braking on mouse/keyboard without physical pedal feel, it is easy to accidentally lock the front or rear tires, resulting in flat spots, understeer, and loss of control.

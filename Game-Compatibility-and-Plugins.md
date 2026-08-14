@@ -4,13 +4,6 @@
 
 **vWheel Hub** is architected to work with virtually every PC sim racing and driving title on the market.
 
----
-
-> 📸 **Screenshot Placeholder:**
-> *Game Selection row with the Auto-Detect toggle switch active, showing automatic detection of running game processes.*
-
----
-
 ## 🏎️ Universal Compatibility Mode
 
 Because vWheel Hub emulates a standard Windows DirectInput game controller (vJoy), **you can play ANY game with mouse steering and keyboard pedals**, even if the game does not provide telemetry:

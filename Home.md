@@ -6,13 +6,6 @@ Welcome to the official documentation for **vWheel Hub** — a high-performance 
 
 Whether you race in *Assetto Corsa*, *Le Mans Ultimate*, *rFactor 2*, *iRacing*, *Assetto Corsa Competizione*, *BeamNG.drive*, or *Rally* titles, **vWheel Hub** provides ultra-low latency mouse steering (with fully customizable polling rates), customizable progressive pedal curves, a 3-tier profile hierarchy (`Game` ➔ `Class` ➔ `Car`), and advanced real-time telemetry helpers.
 
----
-
-> 📸 **Screenshot Placeholder:**
-> *Main Dashboard of vWheel Hub showing the live steering/pedal gauges, vJoy diagnostic card, and active context selector.*
-
----
-
 ## 🎯 What is vWheel Hub & How Does It Work?
 
 Sim racing titles typically expect physical steering wheel hardware (such as Logitech, Thrustmaster, or Direct Drive bases) connected via USB. 

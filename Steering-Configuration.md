@@ -4,13 +4,6 @@
 
 The **Steering Configuration** page gives you complete control over how mouse movements and keyboard keys translate into high-fidelity virtual steering angles.
 
----
-
-> 📸 **Screenshot Placeholder:**
-> *Steering Configuration tab showing sliders for Mouse Sensitivity, Steering Gamma, Polling Rate, and Steering Lock Clamping.*
-
----
-
 ## 🖱️ Mouse Steering Engine
 
 vWheel Hub captures raw mouse motion directly via the **Windows RawInput API**, bypassing Windows desktop acceleration and pointer precision modifiers.

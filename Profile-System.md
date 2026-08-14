@@ -4,13 +4,6 @@
 
 **vWheel Hub** features an intuitive 3-tier profile inheritance hierarchy (`Game` ➔ `Class` ➔ `Car`), a standalone `Universal` profile, full real-time **Undo / Redo** history, and an ultra-compact **Share Code** codec.
 
----
-
-> 📸 **Screenshot Placeholder:**
-> *Context Selector bar (Game ➔ Class ➔ Car) and the Profile Export/Import Dialog with Share Code field.*
-
----
-
 ## 🌳 3-Tier Profile Inheritance (Game ➔ Class ➔ Car)
 
 Different games, car classes, and individual models require tailored setups. For example, a **Ferrari 499P (Hypercar)** in *Le Mans Ultimate* demands different steering lock and pedal curves compared to a **Porsche 911 GT3 R** in *Assetto Corsa Competizione*.

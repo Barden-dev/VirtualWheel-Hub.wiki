@@ -4,13 +4,6 @@
 
 Two of the most innovative features in **vWheel Hub Pro** are **Synthetic Trail Braking** (automated progressive brake release on corner entry) and **Audio Slip Feedback** (auditory force feedback for mouse drivers).
 
----
-
-> 📸 **Screenshot Placeholder:**
-> *Trail Braking and Slip Audio configuration tabs with tone test buttons and threshold sliders.*
-
----
-
 ## 🛑 Synthetic Trail Braking
 
 ### What is Trail Braking?

@@ -4,13 +4,6 @@
 
 **vWheel Hub** provides an intuitive dual-slot keybinding system and granular control over vJoy axis output ranges and inversions.
 
----
-
-> 📸 **Screenshot Placeholder:**
-> *Keybindings configuration page showing primary and secondary key slots, and vJoy Axes page with Min/Max limit boxes.*
-
----
-
 ## ⌨️ Dual-Slot Keybinding System
 
 Every control action in vWheel Hub supports **two simultaneous keybindings** (Key 1 and Key 2), allowing you to assign both keyboard keys and mouse buttons to the same action.

@@ -33,9 +33,6 @@ This guide walks you through setting up **vWheel Hub** from scratch, configuring
 1. Extract and launch `vWheelHub.exe`.
 2. Look at the **vJoy Diagnostic Card** located at the top of the **Dashboard** page.
 
-> 📸 **Screenshot Placeholder:**
-> *vJoy Diagnostic Card on Dashboard showing the "Auto-Configure vJoy" button when Device #1 is unconfigured or missing.*
-
 ### Diagnostic States:
 * 🟢 **Green Status ("Valid / Ready"):** vJoy Device #1 is already detected and properly configured with 3 axes (Steering, Gas, Brake) and at least 2 buttons (Gear Shifting). You are ready to play!
 * 🔴 **Red / Warning Status ("Needs Configuration"):** If Device #1 is missing or not configured yet, simply click the **"Auto-Configure vJoy"** button.

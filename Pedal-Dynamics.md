@@ -6,13 +6,6 @@ In real race cars, throttle and brake pedals are progressive analog mechanisms w
 
 **vWheel Hub's Pedal Dynamics Engine** simulates realistic pedal inertia and modulation with multi-stage attack curves, decay rates, instant cutoffs, and non-linear gamma curves.
 
----
-
-> 📸 **Screenshot Placeholder:**
-> *Gas Logic and Brake Logic configuration tabs showing Attack, Decay, Threshold, and Gamma sliders.*
-
----
-
 ## 🟢 Gas (Throttle) Dynamics
 
 When you press the Gas key on your keyboard, the throttle does not jump instantly to 100% (which would cause severe wheelspin). Instead, it travels through customizable stages:
