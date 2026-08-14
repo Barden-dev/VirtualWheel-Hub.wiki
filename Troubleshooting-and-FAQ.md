@@ -28,13 +28,19 @@ Common questions, troubleshooting steps, and fixes for **vWheel Hub** and the **
 ## 🎮 Steering & Pedal Control Issues
 
 ### 1. "Steering feels jittery, not smooth, or stutters"
-* **Mouse DPI:** Increase your physical mouse sensor DPI to at least **1600–3200 DPI**. Low DPI (like 400 DPI) sends fewer position updates per millimeter.
-* **Polling Rate:** In vWheel Hub's Steering tab, set the **Polling Rate** to **1000 Hz**.
-* **Framerate / VSync:** If your game experiences heavy frame drops, ensure your GPU is running smoothly. RawInput runs on an independent high-priority thread.
+* **Lower the Polling Rate:** If your CPU experiences high load or frame-pacing drops in heavy simulation scenes, try **lowering the Polling Rate** (for example, reducing it from `1000 Hz` down to `400 Hz`, `200 Hz`, or `125 Hz`). Lower polling rates require fewer CPU cycles while maintaining smooth motion.
+* **Mouse DPI:** Ensure your physical mouse sensor is set to a solid DPI (e.g. **1600–3200 DPI**). Extremely low DPI (such as 400 DPI) sends sparse coordinate updates.
+* **Framerate & VSync:** Ensure the game is running at a consistent framerate without heavy micro-stutter.
 
-### 2. "The car holds 100% Brake or Gas when I am NOT touching any keys"
-* **Cause:** The game expects an inverted pedal polarity.
-* **Fix:** In vWheel Hub, navigate to the **vJoy Axes** tab and check **"Invert Brake"** or **"Invert Gas"**. Alternatively, invert the axis inside the game's control settings menu.
+### 2. "The car holds 100% Brake/Gas when NOT pressing keys, or pedals only reach 50%"
+* **Cause:** Different games and physics engines calibrate joystick axes across different numerical ranges (not all games use `-32768` to `+32768`).
+  * **Example (Standard / Universal):** `-32768` to `+32768`.
+  * **Example (Le Mans Ultimate):** Gas `16384` to `32768`, Brake `0` to `16384` with *Invert Brake* checked.
+  * **Example (Assetto Corsa Competizione):** Gas `-16384` to `+32768`, Brake `-16384` to `+16384`.
+* **Fix:**
+  1. In vWheel Hub, navigate to the **vJoy Axes** tab.
+  2. If the pedal is reversed, check the **"Invert Brake"** or **"Invert Gas"** checkbox.
+  3. Adjust the **OutGasMin / OutGasMax** or **OutBrakeMin / OutBrakeMax** values to match the calibration required by your game.
 
 ### 3. "The game doesn't detect my steering or pedal inputs"
 * **Fix:**

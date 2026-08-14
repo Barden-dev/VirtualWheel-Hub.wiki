@@ -22,22 +22,22 @@ Because vWheel Hub emulates a standard Windows DirectInput game controller (vJoy
 
 ---
 
-## 🔍 Process-Based Auto-Detection
+## 🔍 Process-Based Auto-Detection & Telemetry Support
 
 The built-in **Game Detection Service** periodically scans active Windows processes. When you launch a recognized sim racing game, vWheel Hub automatically switches to that game's context profile and restores your custom bindings.
 
-### Pre-Configured Process Detection:
+### Pre-Configured Process Detection & Telemetry Status:
 
 | Game Title | Process Name | Auto-Detect | Telemetry Support |
 | :--- | :--- | :---: | :---: |
-| **Le Mans Ultimate (LMU)** | `Le Mans Ultimate.exe` | ✅ | ✅ Full Telemetry |
-| **rFactor 2** | `rFactor2.exe` | ✅ | ✅ Full Telemetry |
-| **Assetto Corsa Competizione** | `acc.exe` | ✅ | 🔄 Experimental |
-| **Assetto Corsa** | `acs.exe` | ✅ | 🔄 Experimental |
-| **iRacing** | `iRacingSim64DX11.exe` | ✅ | 🔄 Experimental |
-| **Dirt Rally 2.0** | `dirtrally2.exe` | ✅ | 🔄 Experimental |
-| **EA Sports WRC** | `WRC.exe` | ✅ | 🔄 Experimental |
-| **Richard Burns Rally** | `RichardBurnsRally_SSE.exe`| ✅ | 🔄 Experimental |
+| **Le Mans Ultimate (LMU)** | `Le Mans Ultimate.exe` | ✅ Supported | ✅ Full Telemetry |
+| **rFactor 2** | `rFactor2.exe` | ✅ Supported | ✅ Full Telemetry |
+| **Assetto Corsa Competizione** | `acc.exe` | ✅ Supported | ❌ None |
+| **Assetto Corsa** | `acs.exe` | ✅ Supported | ❌ None |
+| **iRacing** | `iRacingSim64DX11.exe` | ✅ Supported | ❌ None |
+| **Dirt Rally 2.0** | `dirtrally2.exe` | ✅ Supported | ❌ None |
+| **EA Sports WRC** | `WRC.exe` | ✅ Supported | ❌ None |
+| **Richard Burns Rally** | `RichardBurnsRally_SSE.exe`| ✅ Supported | ❌ None |
 
 ---
 

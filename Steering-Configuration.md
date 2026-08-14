@@ -2,7 +2,7 @@
 
 > 🌐 **Language / Язык:** **English** | [[Русский|Steering-Configuration-RU]]
 
-The **Steering Configuration** page gives you complete control over how mouse movements and keyboard keys translate into high-fidelity steering angles.
+The **Steering Configuration** page gives you complete control over how mouse movements and keyboard keys translate into high-fidelity virtual steering angles.
 
 ---
 
@@ -17,21 +17,21 @@ vWheel Hub captures raw mouse motion directly via the **Windows RawInput API**, 
 
 ### Key Steering Parameters
 
-| Setting | Range | Description | Recommended Starting Value |
-| :--- | :--- | :--- | :--- |
-| **Mouse Sensitivity** | `0.1` – `10.0` | Global multiplier for mouse horizontal movement. Higher values mean faster wheel rotation with less hand movement. | `1.0` – `2.2` |
-| **Steering Gamma** | `0.5` – `3.0` | Adjusts steering linearity. At `1.0`, response is 100% linear. Higher values (>1.0) make the center range calmer for micro-corrections while keeping full lock reachable. | `1.0` (Linear) or `1.2` – `1.4` |
-| **Steering Offset** | `-5000` – `+5000` | Micro-aligns the physical zero-center if your car tends to pull slightly to one side. | `0` |
-| **Polling Rate** | `125 Hz` – `1000 Hz` | Refresh frequency of the input worker loop. Set to 1000 Hz for maximum smoothness if your mouse supports high report rates. | `1000 Hz` |
-| **Invert Steering** | Toggle | Inverts the steering axis direction (move mouse left to steer right). | `Off` |
+| Setting | Function & Impact |
+| :--- | :--- |
+| **Mouse Sensitivity** | Global multiplier for horizontal mouse movement. Higher values translate a smaller physical mouse stroke into larger steering wheel angle. |
+| **Steering Gamma** | Adjusts steering curve non-linearity. At `1.0`, response is 100% linear. Values above `1.0` make the center range calmer and less twitchy for fine micro-corrections on straights, while still allowing fast full-lock turns. |
+| **Steering Offset** | Shifts the physical zero-center position if your car's alignment or virtual steering requires a constant offset. |
+| **Polling Rate** | Refresh rate (in Hz) of the input worker loop. Fully configurable (e.g. `125 Hz`, `250 Hz`, `500 Hz`, `1000 Hz`, or custom) to match your CPU preferences and mouse hardware capability. |
+| **Invert Steering** | Reverses the steering axis direction (moving the mouse left steers the virtual wheel to the right). |
 
 ---
 
 ## 📐 Steering Lock Clamping (Car Lock vs Global Range)
 
-Different racing cars use different steering lock angles (for example: **Formula 1 = 360°–450°**, **GT3 / GT4 = 540°–720°**, **Road / Drift Cars = 900°–1080°**).
+Different racing cars use different steering lock angles (for example: **Formula = 360°–450°**, **GT3 / GT4 = 540°–720°**, **Road / Drift Cars = 900°–1080°**).
 
-Instead of recalibrating your steering range in Windows or the game for every car:
+Instead of recalibrating your steering range in Windows or inside every game menu for each car:
 
 ```mermaid
 flowchart TD
@@ -43,10 +43,10 @@ flowchart TD
     E --> F
 ```
 
-1. **Enable Steering Lock Clamp:** Toggle on.
+1. **Enable Steering Lock Clamp:** Toggle switch on.
 2. **Global Steering Range:** Set this to the maximum steering degree configured in your game (e.g. `900°` or `1080°`).
 3. **Car Steering Lock:** Set the actual physical steering lock of your current car (e.g. `540°` for GT3).
-4. **Result:** vWheel Hub automatically restricts the virtual joystick axis limit to exactly match the real car's ratio (`CarLock / GlobalRange`), preventing over-rotation and ensuring 1:1 fidelity with the in-cockpit animation!
+4. **Result:** vWheel Hub automatically restricts the virtual joystick axis limit to exactly match the real car's ratio (`CarLock / GlobalRange`), ensuring 1:1 fidelity with the in-cockpit animation!
 
 ---
 
@@ -55,16 +55,13 @@ flowchart TD
 For players who prefer or need to steer using keyboard buttons (e.g. `A`/`D` or Arrow Keys) rather than a mouse:
 
 1. Enable **"Use Keyboard Only Mode"**.
-2. **Key Steer Ramp-Up Time (`ms`):** How many milliseconds it takes for the steering to ramp from center (`0%`) to maximum lock (`100%`). (Default: `200 ms`).
-3. **Key Steer Ramp-Down Time (`ms`):** How quickly the wheel centers itself when you release the steer key. (Default: `150 ms`).
+2. **Key Steer Ramp-Up Time (`ms`):** Duration in milliseconds for the steering angle to ramp smoothly from center (`0%`) to maximum lock (`100%`) while holding the steer key.
+3. **Key Steer Ramp-Down Time (`ms`):** Speed at which the wheel returns to center when releasing the steer key.
 4. **Snap to Full Lock:** If enabled, skips smooth ramping and immediately sets the wheel to full lock on keypress.
 
 ---
 
-## 🎯 Pro Tips for Precision Steering
+## 🎯 Tips for Precision Steering
 
-> [!TIP]
-> **Mouse DPI Recommendation:** We recommend setting your mouse hardware sensor to at least **1600–3200 DPI**. Higher mouse DPI provides more raw count packets per millimeter, making the virtual wheel rotation silky smooth at 1000 Hz.
-
-> [!NOTE]
-> **Centering the Wheel:** If you lose alignment or want to quickly reset your wheel straight ahead, press your assigned **Center Steering Hotkey** (default: `Space` or custom key).
+* **Mouse Sensor DPI:** Setting your hardware mouse sensor to **1600–3200 DPI** provides high-density input packets, delivering smooth steering response.
+* **Centering the Wheel:** If you lose alignment, press your assigned **Center Steering Hotkey** (e.g. `Space` or custom key) to instantly reset the wheel dead-center.

@@ -2,7 +2,7 @@
 
 > 🌐 **Language / Язык:** **English** | [[Русский|Profile-System-RU]]
 
-**vWheel Hub** features a modern 4-tier hierarchical profile inheritance architecture, full real-time **Undo / Redo** history, and an ultra-compact **Share Code** codec.
+**vWheel Hub** features an intuitive 3-tier profile inheritance hierarchy (`Game` ➔ `Class` ➔ `Car`), a standalone `Universal` profile, full real-time **Undo / Redo** history, and an ultra-compact **Share Code** codec.
 
 ---
 
@@ -11,30 +11,31 @@
 
 ---
 
-## 🌳 4-Tier Hierarchical Inheritance
+## 🌳 3-Tier Profile Inheritance (Game ➔ Class ➔ Car)
 
 Different games, car classes, and individual models require tailored setups. For example, a **Ferrari 499P (Hypercar)** in *Le Mans Ultimate* demands different steering lock and pedal curves compared to a **Porsche 911 GT3 R** in *Assetto Corsa Competizione*.
 
-Instead of duplicating entire configuration files, vWheel Hub resolves settings hierarchically:
+vWheel Hub organizes game settings into a clean **3-tier inheritance chain**:
 
 ```mermaid
 graph TD
-    U["1. Universal Profile (Base fallback for all sims)"]
-    G["2. Game Context (e.g. Le Mans Ultimate)"]
-    C["3. Car Class (e.g. Hypercar / GT3 / LMP2)"]
-    M["4. Car Model (e.g. Ferrari 499P)"]
+    G["1. Game Context (e.g. Le Mans Ultimate)"]
+    C["2. Car Class (e.g. Hypercar / GT3 / LMP2)"]
+    M["3. Car Model (e.g. Ferrari 499P)"]
 
-    U --> G --> C --> M
+    G --> C --> M
 ```
 
 ### How Cascading Overrides Work:
-1. **Fallback Resolution:** When you drive a specific car, vWheel Hub first checks if you customized a setting for that **Car Model**.
-2. If that value is untouched, it seamlessly inherits the setting from the **Car Class**.
-3. If the class has no override, it falls back to the **Game Context**.
-4. If the game has no override, it uses your global **Universal Profile**.
+1. **Car Model Level:** When you drive a specific car, vWheel Hub first checks if you customized a setting for that specific car model.
+2. **Class Level Fallback:** If that setting is untouched, it automatically inherits the value from the **Car Class** profile.
+3. **Game Level Fallback:** If the class has no override, it falls back to the main **Game Context** profile.
+
+### 🌐 Standalone Universal Profile
+The **Universal** profile exists as a standalone global profile for general driving games, unlisted simulators, or when no specific game context is selected. It lets you maintain a universal keyboard/mouse preset that works across any title.
 
 > [!TIP]
-> You only need to configure base sensitivities once in **Universal**. Then, simply override specific values (like Steering Lock or Traction Control) for individual cars!
+> You only need to configure base sensitivities once at the Game or Class level. Then, simply override specific values (like Steering Lock or Traction Control) for individual cars!
 
 ---
 

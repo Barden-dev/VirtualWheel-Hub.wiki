@@ -14,24 +14,24 @@ Two of the most innovative features in **vWheel Hub Pro** are **Synthetic Trail 
 ## 🛑 Synthetic Trail Braking
 
 ### What is Trail Braking?
-In real-world motorsport, **Trail Braking** is the advanced driving technique where a driver begins heavy braking in a straight line, but as they turn the steering wheel into the corner, they progressively bleed off brake pressure. This keeps weight on the front tires to generate front grip and rotate the car into the apex without overloading the tire contact patch.
+In real-world motorsport, **Trail Braking** is an advanced driving technique where a driver begins heavy braking in a straight line, but as they turn the steering wheel into the corner, they progressively bleed off brake pressure. This keeps weight on the front tires to generate front grip and rotate the car into the apex without overloading the tire contact patch.
 
 ```mermaid
 flowchart LR
     A[Hard Straight-line Braking: 100%] --> B[Turn Wheel into Corner Apex]
     B --> C[Synthetic Engine Calculates Steering Angle %]
     C --> D[Automatically Bleeds Off Brake to 30% ➔ 15% ➔ 0%]
-    D --> E[Perfect Corner Rotation Without Lockup]
+    D --> E[Smooth Corner Rotation Without Overloading Tires]
 ```
 
-### Trail Braking Math & Settings
+### Trail Braking Parameters
 
-| Parameter | Recommended Value | Explanation |
-| :--- | :--- | :--- |
-| **Enable Trail Braking** | `On` / `Off` | Toggles synthetic trail braking. *(Mutually exclusive with ABS Helper).* |
-| **TB Intensity** | `0.60` – `0.90` | How aggressively the brake pressure limit decreases as you steer deeper into the turn. |
-| **TB Min Limit** | `0.10` – `0.25` | The minimum brake floor percentage allowed at maximum steering lock (e.g. `0.15` = 15% minimum trail). |
-| **TB Decay** | `1500` – `3000` | Smooth transition speed at which excess brake pressure is drained as you turn in. |
+| Parameter | Function & Mechanics |
+| :--- | :--- |
+| **Enable Trail Braking** | Toggles synthetic trail braking. *(Mutually exclusive with ABS Helper).* |
+| **TB Intensity** | How aggressively the allowable brake pressure drops as steering lock angle increases. |
+| **TB Min Limit** | The minimum brake floor percentage allowed at maximum steering lock (e.g. `0.20` = 20% minimum trail limit). |
+| **TB Decay** | Transition rate at which excess brake pressure drains away as you turn in. |
 
 ---
 
@@ -44,17 +44,17 @@ When racing with a high-end Direct Drive wheel, drivers feel understeer and over
 ```mermaid
 graph TD
     A[Telemetry Tire Slip Data] --> B{Grip Status}
-    B -->|Front Tires Scrubbing| C[High Tone Beep: Understeer Cue 650 Hz]
-    B -->|Rear Tires Sliding| D[Low Tone Beep: Oversteer Cue 280 Hz]
-    B -->|Driven Tires Spinning| E[TC Audio Beep: 500 Hz]
+    B -->|Front Tires Scrubbing| C[High Tone Beep: Understeer Cue]
+    B -->|Rear Tires Sliding| D[Low Tone Beep: Oversteer Cue]
+    B -->|Driven Tires Spinning| E[TC Audio Beep: Traction Loss]
 ```
 
 ### Slip Audio Parameters
 
-* **Understeer Tone:** High-pitch frequency (default: `650 Hz`, duration: `80 ms`). Indicates front tires are scrubbing and losing steering grip.
-* **Oversteer Tone:** Low-pitch frequency (default: `280 Hz`, duration: `100 ms`). Alerts you that the rear end is stepping out into a power slide.
-* **TC Tone:** Distinct mid-range beep (default: `500 Hz`, duration: `60 ms`). Notifies you that traction control has kicked in.
-* **Audio Slip Min Speed:** Minimum car speed (default: `50 km/h`) before audio cues trigger.
+* **Understeer Tone:** High-pitch frequency tone. Indicates front tires are scrubbing and losing steering grip.
+* **Oversteer Tone:** Low-pitch frequency tone. Alerts you that the rear end is stepping out into a power slide.
+* **TC Tone:** Distinct mid-range beep. Notifies you that traction control has kicked in.
+* **Audio Slip Min Speed:** Minimum car speed before audio cues are enabled.
 
 > [!TIP]
 > You can click the **"Test Tone"** button on the Slip Audio page inside vWheel Hub to preview and customize the pitch and duration to your personal preference!

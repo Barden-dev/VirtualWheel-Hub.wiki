@@ -70,12 +70,9 @@ Once vJoy is ready, configure your racing game to recognize the virtual device:
 
 ## 🏁 Step 4: Activating vWheel Hub
 
-1. In vWheel Hub, click the **"Is Active"** toggle switch in the top bar (or press your assigned hotkey, default: `F8` / `Pause Break`).
-2. Lock your mouse into the game screen (default toggle hotkey: `F7` or custom).
-3. Jump into a practice session and test your steering and pedal response!
-
-> [!NOTE]
-> When the Hub is **Active**, horizontal mouse movement is converted into wheel turns. When you need your mouse pointer back to navigate menus, simply toggle the Hub off or unlock mouse capture.
+1. In vWheel Hub, toggle the **"Is Active"** switch at the top to enable the hub engine.
+2. You can also assign custom hotkeys for **Toggle Hub Active**, **Toggle Mouse Lock**, and **Center Steering** in the **Key Bindings** tab.
+3. Switch to your game and enjoy smooth mouse steering and progressive keyboard pedal control!
 
 ---
 

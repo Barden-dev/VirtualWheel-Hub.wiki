@@ -11,11 +11,11 @@
 | Feature / Capability | Free (Open Source) | Pro Version (Boosty) |
 | :--- | :---: | :---: |
 | **High-Precision RawInput Mouse Steering** | ✅ | ✅ |
-| **Customizable Polling Rate up to 1000 Hz** | ✅ | ✅ |
+| **Customizable Polling Rate (Hz)** | ✅ | ✅ |
 | **Gas & Brake Dynamics (Attack, Decay, Gamma)** | ✅ | ✅ |
 | **Steering Non-Linearity & Lock Clamping** | ✅ | ✅ |
 | **Keyboard-Only Steering Mode** | ✅ | ✅ |
-| **Hierarchical Profile System (Game ➔ Class ➔ Car)** | ✅ | ✅ |
+| **3-Tier Profile Hierarchy (Game ➔ Class ➔ Car)** | ✅ | ✅ |
 | **Real-Time Undo & Redo History** | ✅ | ✅ |
 | **Profile Sharing (.vwh files & VWH1- Share Codes)** | ✅ | ✅ |
 | **vJoy Diagnostic & 1-Click Auto-Config** | ✅ | ✅ |

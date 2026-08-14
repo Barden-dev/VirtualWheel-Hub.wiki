@@ -4,7 +4,7 @@
 
 Welcome to the official documentation for **vWheel Hub** — a high-performance Windows utility that turns your standard **Mouse and Keyboard** into a precise, responsive, and competitive virtual steering wheel for PC Sim Racing.
 
-Whether you race in *Assetto Corsa*, *Le Mans Ultimate*, *rFactor 2*, *iRacing*, *Assetto Corsa Competizione*, *BeamNG.drive*, or *Rally* titles, **vWheel Hub** provides ultra-low latency mouse steering (up to **1000 Hz**), customizable progressive pedal curves, a hierarchical profile system, and advanced real-time telemetry helpers.
+Whether you race in *Assetto Corsa*, *Le Mans Ultimate*, *rFactor 2*, *iRacing*, *Assetto Corsa Competizione*, *BeamNG.drive*, or *Rally* titles, **vWheel Hub** provides ultra-low latency mouse steering (with fully customizable polling rates), customizable progressive pedal curves, a 3-tier profile hierarchy (`Game` ➔ `Class` ➔ `Car`), and advanced real-time telemetry helpers.
 
 ---
 
@@ -39,15 +39,15 @@ Explore the documentation guides below:
 | Guide | Description |
 | :--- | :--- |
 | **[[🚀 Getting Started & vJoy Setup\|Getting-Started]]** | Step-by-step setup guide, 1-Click vJoy configuration, and first game launch. |
-| **[[🎮 Steering Configuration\|Steering-Configuration]]** | Mouse sensitivity, polling rate (up to 1000Hz), gamma curves, lock clamping, and keyboard steering. |
+| **[[🎮 Steering Configuration\|Steering-Configuration]]** | Mouse sensitivity, customizable polling rates, gamma curves, lock clamping, and keyboard steering. |
 | **[[⚡ Pedal Dynamics\|Pedal-Dynamics]]** | Gas and Brake dynamics: Fast/Slow Attack, Thresholds, Decay, and Gamma. |
 | **[[📡 Telemetry Helpers\|Telemetry-Helpers]]** | Real-time ABS Wheel Lockup Prevention, TC Throttle Control, and Speed-Sensitive Steering. |
 | **[[🏎️ Trail Braking & Audio Cues\|Trail-Braking-and-Audio]]** | Corner-entry Synthetic Trail Braking and Slip/Tire audio cues. |
-| **[[📁 Profile Hierarchy & Sharing\|Profile-System]]** | Multi-tier profile inheritance (`Game` ➔ `Class` ➔ `Car`), Undo/Redo, and Share Codes. |
+| **[[📁 Profile Hierarchy & Sharing\|Profile-System]]** | 3-tier profile inheritance (`Game` ➔ `Class` ➔ `Car`), standalone Universal profile, Undo/Redo, and Share Codes. |
 | **[[🕹️ Game Compatibility & Plugins\|Game-Compatibility-and-Plugins]]** | Universal game compatibility, auto-detection, and game plugin setups. |
 | **[[⌨️ Hotkeys & Axis Mapping\|Keybindings-and-vJoy-Mapping]]** | Dual keybinding assignments, shifting buttons, and custom vJoy axis routing. |
 | **[[⭐ Free vs Pro Comparison\|Free-vs-Pro]]** | Breakdown of Open Source vs Pro (Boosty) features. |
-| **[[🔧 Troubleshooting & FAQ\|Troubleshooting-and-FAQ]]** | Resolving vJoy issues, input lag, anti-cheat compatibility, and FAQs. |
+| **[[🔧 Troubleshooting & FAQ\|Troubleshooting-and-FAQ]]** | Resolving vJoy issues, tuning polling rates, axis calibration ranges, anti-cheat compatibility, and FAQs. |
 
 ---
 
@@ -55,7 +55,7 @@ Explore the documentation guides below:
 
 * **Universal Compatibility:** You can play **ANY racing title** right out of the box using basic mouse steering and keyboard controls, even without game telemetry plugins.
 * **1-Click Diagnostic:** Check the **vJoy Diagnostic Card** on the Dashboard. If vJoy isn't set up yet, click **"Auto-Configure vJoy"** for an automatic 1-click setup.
-* **Toggle Hotkey:** By default, you can activate/deactivate the Hub or lock your mouse cursor in-game by pressing your assigned hotkeys (configurable in the Hotkeys tab).
+* **Context Profiles:** Easily organize your settings using the 3-tier hierarchy (`Game` ➔ `Class` ➔ `Car`) or use the standalone `Universal` profile for general gaming.
 
 ---
 
