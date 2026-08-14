@@ -1,6 +1,6 @@
 # 🏎️ Trail Braking & Slip Audio Cues
 
-> 🌐 **Language / Язык:** **English** | [[Русский|Trail-Braking-and-Audio-RU]]
+> 🌐 **Language / Язык:** **English** | [[Русский|RU-Trail-Braking-and-Audio]]
 
 Two of the most innovative features in **vWheel Hub Pro** are **Synthetic Trail Braking** (automated progressive brake release on corner entry) and **Audio Slip Feedback** (auditory force feedback for mouse drivers).
 

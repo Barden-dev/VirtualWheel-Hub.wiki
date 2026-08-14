@@ -1,6 +1,6 @@
 # ⭐ Free (Open Source) vs Pro Version
 
-> 🌐 **Language / Язык:** **English** | [[Русский|Free-vs-Pro-RU]]
+> 🌐 **Language / Язык:** **English** | [[Русский|RU-Free-vs-Pro]]
 
 **vWheel Hub** is developed under an open-core model. The core mouse steering engine and pedal physics are **100% Free and Open Source**, while advanced telemetry-driven driving assistants and automated tooling are available in the **Pro Version** for subscribers and supporters.
 

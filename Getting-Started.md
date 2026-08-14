@@ -1,6 +1,6 @@
 # 🚀 Getting Started & vJoy Setup
 
-> 🌐 **Language / Язык:** **English** | [[Русский|Getting-Started-RU]]
+> 🌐 **Language / Язык:** **English** | [[Русский|RU-Getting-Started]]
 
 This guide walks you through setting up **vWheel Hub** from scratch, configuring the **vJoy** virtual joystick driver, and setting up your first racing game.
 

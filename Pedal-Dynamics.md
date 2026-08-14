@@ -1,6 +1,6 @@
 # ⚡ Pedal Dynamics (Gas & Brake)
 
-> 🌐 **Language / Язык:** **English** | [[Русский|Pedal-Dynamics-RU]]
+> 🌐 **Language / Язык:** **English** | [[Русский|RU-Pedal-Dynamics]]
 
 In real race cars, throttle and brake pedals are progressive analog mechanisms with springs, dampers, and hydraulic load cells. On a keyboard, keys are binary (either 100% pressed or 0% released).
 

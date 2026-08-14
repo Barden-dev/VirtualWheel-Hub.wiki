@@ -1,6 +1,6 @@
 # 🏎️ Welcome to the vWheel Hub Wiki
 
-> 🌐 **Language / Язык:** **English** | [[Русский|Home-RU]]
+> 🌐 **Language / Язык:** **English** | [[Русский|RU-Home]]
 
 Welcome to the official documentation for **vWheel Hub** — a high-performance Windows utility that turns your standard **Mouse and Keyboard** into a precise, responsive, and competitive virtual steering wheel for PC Sim Racing.
 

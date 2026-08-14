@@ -1,6 +1,6 @@
 # 🎮 Steering Configuration
 
-> 🌐 **Language / Язык:** **English** | [[Русский|Steering-Configuration-RU]]
+> 🌐 **Language / Язык:** **English** | [[Русский|RU-Steering-Configuration]]
 
 The **Steering Configuration** page gives you complete control over how mouse movements and keyboard keys translate into high-fidelity virtual steering angles.
 
@@ -15,7 +15,7 @@ vWheel Hub captures raw mouse motion directly via the **Windows RawInput API**, 
 | **Mouse Sensitivity** | Global multiplier for horizontal mouse movement. Higher values translate a smaller physical mouse stroke into larger steering wheel angle. |
 | **Steering Gamma** | Adjusts steering curve non-linearity. At `1.0`, response is 100% linear. Values above `1.0` make the center range calmer and less twitchy for fine micro-corrections on straights, while still allowing fast full-lock turns. |
 | **Steering Offset** | Shifts the physical zero-center position if your car's alignment or virtual steering requires a constant offset. |
-| **Polling Rate** | Refresh rate (in Hz) of the input worker loop. Fully configurable (e.g. `125 Hz`, `250 Hz`, `500 Hz`, `1000 Hz`, or custom) to match your CPU preferences and mouse hardware capability. |
+| **Polling Rate** | Refresh rate (in Hz) of the input worker loop. Fully configurable (e.g. `125 Hz`, `200 Hz`, `400 Hz`, `500 Hz`, `1000 Hz`, or custom) to match the game engine's physics tick rate and your CPU preferences. |
 | **Invert Steering** | Reverses the steering axis direction (moving the mouse left steers the virtual wheel to the right). |
 
 ---
@@ -56,5 +56,6 @@ For players who prefer or need to steer using keyboard buttons (e.g. `A`/`D` or 
 
 ## 🎯 Tips for Precision Steering
 
+* **Match Polling Rate to Game Physics:** If you notice jitter or stuttering in steering in specific games (like *Le Mans Ultimate* or *rFactor 2*), find out the game's internal physics tick rate and match vWheel Hub's **Polling Rate** to it (e.g. `200 Hz` for LMU). Setting too high of a polling rate when the game engine cannot process it causes queued input lag.
 * **Mouse Sensor DPI:** Setting your hardware mouse sensor to **1600–3200 DPI** provides high-density input packets, delivering smooth steering response.
 * **Centering the Wheel:** If you lose alignment, press your assigned **Center Steering Hotkey** (e.g. `Space` or custom key) to instantly reset the wheel dead-center.

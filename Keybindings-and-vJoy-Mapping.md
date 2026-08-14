@@ -1,6 +1,6 @@
 # ⌨️ Keybindings & vJoy Axis Mapping
 
-> 🌐 **Language / Язык:** **English** | [[Русский|Keybindings-and-vJoy-Mapping-RU]]
+> 🌐 **Language / Язык:** **English** | [[Русский|RU-Keybindings-and-vJoy-Mapping]]
 
 **vWheel Hub** provides an intuitive dual-slot keybinding system and granular control over vJoy axis output ranges and inversions.
 

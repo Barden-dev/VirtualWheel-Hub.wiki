@@ -16,17 +16,17 @@
 ---
 
 ### 🇷🇺 Русская документация
-* **[[Главная страница|Home-RU]]**
-* **[[🚀 Быстрый старт и установка vJoy|Getting-Started-RU]]**
-* **[[🎮 Настройка рулевого управления|Steering-Configuration-RU]]**
-* **[[⚡ Динамика педалей (Газ и Тормоз)|Pedal-Dynamics-RU]]**
-* **[[📡 Телеметрические ассистенты (ABS и TC)|Telemetry-Helpers-RU]]**
-* **[[🏎️ Trail Braking и звуковой фидбек|Trail-Braking-and-Audio-RU]]**
-* **[[📁 Иерархия профилей и экспорт|Profile-System-RU]]**
-* **[[🕹️ Поддерживаемые игры и плагины|Game-Compatibility-and-Plugins-RU]]**
-* **[[⌨️ Горячие клавиши и оси vJoy|Keybindings-and-vJoy-Mapping-RU]]**
-* **[[⭐ Сравнение Free и Pro версий|Free-vs-Pro-RU]]**
-* **[[🔧 Решение проблем и FAQ|Troubleshooting-and-FAQ-RU]]**
+* **[[Главная страница|RU-Home]]**
+* **[[🚀 Быстрый старт и установка vJoy|RU-Getting-Started]]**
+* **[[🎮 Настройка рулевого управления|RU-Steering-Configuration]]**
+* **[[⚡ Динамика педалей (Газ и Тормоз)|RU-Pedal-Dynamics]]**
+* **[[📡 Телеметрические ассистенты (ABS и TC)|RU-Telemetry-Helpers]]**
+* **[[🏎️ Trail Braking и звуковой фидбек|RU-Trail-Braking-and-Audio]]**
+* **[[📁 Иерархия профилей и экспорт|RU-Profile-System]]**
+* **[[🕹️ Поддерживаемые игры и плагины|RU-Game-Compatibility-and-Plugins]]**
+* **[[⌨️ Горячие клавиши и оси vJoy|RU-Keybindings-and-vJoy-Mapping]]**
+* **[[⭐ Сравнение Free и Pro версий|RU-Free-vs-Pro]]**
+* **[[🔧 Решение проблем и FAQ|RU-Troubleshooting-and-FAQ]]**
 
 ---
 

@@ -1,6 +1,6 @@
 # 📁 Profile System & Sharing
 
-> 🌐 **Language / Язык:** **English** | [[Русский|Profile-System-RU]]
+> 🌐 **Language / Язык:** **English** | [[Русский|RU-Profile-System]]
 
 **vWheel Hub** features an intuitive 3-tier profile inheritance hierarchy (`Game` ➔ `Class` ➔ `Car`), a standalone `Universal` profile, full real-time **Undo / Redo** history, and an ultra-compact **Share Code** codec.
 

@@ -1,6 +1,6 @@
 # 📡 Telemetry Helpers (ABS, TC & Speed Sensitivity)
 
-> 🌐 **Language / Язык:** **English** | [[Русский|Telemetry-Helpers-RU]]
+> 🌐 **Language / Язык:** **English** | [[Русский|RU-Telemetry-Helpers]]
 
 In modern sim racing titles, telemetry provides a high-speed data stream representing individual tire rotational speeds, suspension travel, vehicle speed, and wheel slip angles.
 

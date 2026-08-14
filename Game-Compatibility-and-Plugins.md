@@ -1,6 +1,6 @@
 # 🕹️ Game Compatibility & Plugins
 
-> 🌐 **Language / Язык:** **English** | [[Русский|Game-Compatibility-and-Plugins-RU]]
+> 🌐 **Language / Язык:** **English** | [[Русский|RU-Game-Compatibility-and-Plugins]]
 
 **vWheel Hub** is architected to work with virtually every PC sim racing and driving title on the market.
 
