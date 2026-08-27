@@ -1,73 +1,88 @@
-# 📡 Telemetry Helpers (ABS, TC & Speed Sensitivity)
+# 📡 Telemetry Helpers (ABS, Smart TC & Adaptive Grip Learning)
 
 > 🌐 **Language / Язык:** **English** | [[Русский|RU-Telemetry-Helpers]]
 
-In modern sim racing titles, telemetry provides a high-speed data stream representing individual tire rotational speeds, suspension travel, vehicle speed, and wheel slip angles.
+In modern sim racing titles, telemetry provides a high-speed data stream representing individual tire rotational speeds, vehicle velocity, and track conditions in real time.
 
-**vWheel Hub Pro** leverages live game telemetry to drive intelligent driver assist algorithms: **Telemetry ABS**, **Traction Control (TC)**, and **Speed-Sensitive Steering**.
-
-## 🛑 Telemetry ABS Helper (Anti-Lock Braking)
-
-When braking on mouse/keyboard without physical pedal feel, it is easy to accidentally lock the front or rear tires, resulting in flat spots, understeer, and loss of control.
-
-The **ABS Helper** monitors the rotational speeds of all 4 tires in real time:
-
-```mermaid
-flowchart LR
-    A[Brake Input Applied] --> B[Telemetry Engine]
-    B -->|Check Tire Slip Ratio| C{Slip > Threshold?}
-    C -->|Yes: Locking Up| D[Dynamically Scale Brake Pressure Down]
-    C -->|No: Full Grip| E[Pass 100% Brake Pressure]
-    D --> F[vJoy Brake Axis]
-    E --> F
-```
-
-### ABS Helper Parameters
-
-| Parameter | Function & Mechanics |
-| :--- | :--- |
-| **Enable ABS Helper** | Toggles the active telemetry ABS algorithm. *(Note: Mutually exclusive with Synthetic Trail Braking).* |
-| **ABS Slip Threshold** | The tire slip ratio percentage where ABS intervention triggers (e.g. `0.10` = activates when wheel rotational lock exceeds 10% slip). |
-| **ABS Min Scale** | The lowest allowable brake pressure multiplier floor during active intervention (prevents ABS from dumping 100% of your brake pressure). |
-| **ABS Min Speed** | Vehicle speed threshold (in km/h) below which the ABS helper is deactivated, preventing interference when stopped on pit road or grid starts. |
+**vWheel Hub Pro** leverages live simulator telemetry to drive intelligent driver assist features: **Reactive Telemetry ABS**, **Smart Traction Control (TC)**, **Adaptive Grip Learning**, **Speed-Sensitive Steering**, and **In-Menu Control Suspension / Cursor Management**.
 
 ---
 
-## ⚡ Telemetry TC Helper (Traction Control)
+## 🛑 Telemetry ABS Helper (Anti-Lock Braking System)
 
-The **TC Helper** continuously compares the rotational velocity of the driven wheels against the car's ground velocity.
+When braking on mouse and keyboard without physical pedal force-feedback, it is easy to inadvertently lock up the front or rear tires, causing flat spots, understeer, and loss of directional control.
 
-When you apply throttle too aggressively on corner exits or low-grip surfaces, the TC Helper smoothly scales down the throttle axis to restore grip without inducing severe power slides.
+The **ABS Helper** monitors the rotational speeds of all 4 tires in real time. As soon as the system detects imminent tire lockup, it smoothly and rapidly modulates brake pressure to regain grip, simulating a real motorsport ABS system.
 
-### TC Helper Parameters
+### ABS Helper Parameters:
 
-| Parameter | Function & Mechanics |
-| :--- | :--- |
-| **Enable TC Helper** | Toggles telemetry-based traction control modulation. |
-| **TC Slip Threshold** | Amount of wheelspin tolerated before intervention begins (e.g. `0.05` = 5% wheelspin). |
-| **TC Min Scale** | The lowest throttle floor percentage during active intervention, preventing the engine from cutting out completely. |
-| **TC Min Speed** | Speed threshold below which launch wheelspin is permitted. |
+| Parameter | Default | Function |
+| :--- | :---: | :--- |
+| **Enable ABS Helper** | `false` | Toggles telemetry ABS intervention. *(Mutually exclusive with Synthetic Trail Braking).* |
+| **ABS Slip Threshold** | `0.10` (ACC/ACE: `0.14`, LMU: `0.05`) | The wheel slip percentage where ABS intervention triggers. |
+| **ABS Drop Amount** | `0.10` (10%) | Maximum percentage the brake pressure is allowed to drop during intervention (DropAmount) to prevent losing braking power. |
+| **ABS Cut Rate** | `25.0` | Speed of brake pressure drop when lockup is detected (CutRate). |
+| **ABS Recover Rate** | `2.0` – `3.0` | Speed at which brake pressure smoothly ramps back up once tires regain grip (RecoverRate). |
+| **ABS Min Speed** | `10.0 km/h` | Vehicle speed floor below which ABS is disabled, allowing full holding brake at a standstill or pit box. |
+
+---
+
+## ⚡ Smart Traction Control (TC Helper)
+
+The **TC Helper** continuously monitors driven wheel slip when applying throttle. When accelerating hard on corner exits, over curbs, or in wet weather, the TC Helper smoothly reduces throttle output to prevent oversteer and maintain maximum forward acceleration.
+
+### TC Helper Parameters:
+
+| Parameter | Default | Function |
+| :--- | :---: | :--- |
+| **Enable TC Helper** | `false` | Toggles telemetry traction control modulation. |
+| **TC Slip Threshold** | `0.05` (5%) | Tolerated wheelspin percentage before throttle modulation begins. |
+| **TC Drop Amount** | `0.15` (15%) | Maximum throttle reduction floor (DropAmount) to prevent engine cutouts. |
+| **TC Cut Rate** | `20.0` (ACC/ACE: `15.0`) | Speed of throttle cut upon detecting excessive wheelspin (CutRate). |
+| **TC Recover Rate** | `3.0` – `5.0` | Speed of throttle recovery once traction is re-established (RecoverRate). |
+| **TC Min Speed** | `5.0 km/h` | Speed floor below which launch wheelspin is permitted for standing starts. |
+
+---
+
+## 🧠 Adaptive Grip Learning
+
+vWheel Hub features an adaptive grip learning engine that continuously analyzes your car's behavior on track and dynamically adapts to the true traction limits of each car across different speeds and steering angles.
+
+### How It Works:
+* **Per-Car Profiles:** Learned grip data is stored independently for each vehicle model and class.
+* **Dry & Wet Weather Segregation:** The app automatically separates dry and wet track grip learning.
+* **Seamless Background Operation:** All updates are processed smoothly in the background without causing stutters during driving.
+
+### UI Cache Management Actions:
+On the **Telemetry Helpers** tab in vWheel Hub, three quick management tools are available:
+* **Reset Car:** Resets learned grip data for the currently active car model.
+* **Reset All:** Clears all saved adaptive grip data across all games and cars.
+* **Open Cache Folder:** Opens the local cache directory in Windows File Explorer.
 
 ---
 
 ## 🏎️ Speed-Sensitive Steering
 
-At high speeds (e.g. 250 km/h down long straights), small mouse twitches could unsettle the car. At slow hairpin speeds (30 km/h), you need full lock rotation.
+At high straightaway speeds, tiny mouse twitches can make the car twitchy and unstable. Conversely, in slow hairpins, you require full steering agility.
 
-**Speed-Sensitive Steering** dynamically scales your mouse sensitivity according to current vehicle telemetry speed:
+**Speed-Sensitive Steering** dynamically dampens mouse steering sensitivity at higher speeds, keeping the car composed on fast straights while maintaining responsiveness in slow corners.
 
-```mermaid
-graph LR
-    Zero[Low Speed: 100% Sensitivity] --> Ramp[Intermediate: Linear Scaling] --> High[High Speed: Min Multiplier Floor]
-```
-
-### Parameters
-
-* **Speed Sens Min Speed:** Speed where sensitivity reduction begins.
-* **Speed Sens Max Speed:** Speed where maximum sensitivity reduction is reached.
-* **Speed Sens Min Multiplier:** Lowest sensitivity multiplier ratio applied at top speed.
+### Parameters:
+* **Speed Sens Min Speed (default `30.0 km/h`):** Speed where sensitivity reduction begins.
+* **Speed Sens Max Speed (default `200.0 km/h`):** Speed where maximum stability damping is reached.
+* **Speed Sens Min Multiplier (default `0.50`):** Sensitivity floor applied at high speed (e.g. `0.50` = 50% of baseline sensitivity).
 
 ---
 
-> [!TIP]
-> **Pro Tip:** If your car already has built-in electronic ABS / TC in the simulator setup (e.g. GT3 cars in ACC or LMU), you can use either the in-game electronics, vWheel Hub's telemetry helpers, or combine them for maximum stability!
+## ⏸️ In-Menu Control Suspension & Cursor Auto-Unlock
+
+* **In-Menu Control Suspension:** Automatically neutralizes throttle, brake, and gear shifting while inside pit menus, garage, or pause screens to prevent accidental inputs.
+* **Auto-Unlock Mouse Cursor in Menu:** Instantly frees the cursor in menus and automatically re-locks it when returning to track.
+
+---
+
+## ⏭️ Next Steps
+
+* **[[⚡ Fine-Tune Schema V2 Pedal Attack & Decay Times|Pedal-Dynamics]]**
+* **[[🏎️ Enable Corner-Entry Synthetic Trail Braking|Trail-Braking-and-Audio]]**
+* **[[🕹️ Verify Game Telemetry & Plugin Status|Game-Compatibility-and-Plugins]]**
