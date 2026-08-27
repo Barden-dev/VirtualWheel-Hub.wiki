@@ -89,10 +89,6 @@ Common questions, troubleshooting solutions, diagnostic procedures, and fixes fo
 ## 🎮 Steering & Pedal Calibration
 
 ### 1. "The car holds 100% Brake/Gas when NOT pressing keys, or pedals only reach 50%"
-**Cause:** Different game engines calibrate joystick axes across different numerical ranges.
-* **Standard / Universal:** `-32768` to `+32768`.
-* **Le Mans Ultimate:** Gas `16384` to `32768`, Brake `0` to `16384` (*Invert Brake* checked).
-* **Assetto Corsa Competizione:** Gas `-16384` to `+32768`, Brake `-16384` to `+16384`.
 
 **How to Fix:**
 1. In vWheel Hub, navigate to the **vJoy Axes** tab.
