@@ -4,6 +4,8 @@
 
 ## Trail Braking
 
+Available in both Free and PRO. Uses your steering input and needs no game data.
+
 **Controls → Trail Braking** contains the synthetic helper: it limits braking as steering increases. Intensity controls intervention, the minimum limit retains a fraction of braking, and decay time controls how smoothly pressure falls.
 
 It uses the hub's steering and brake input and is distinct from telemetry ABS. The two helpers cannot run together. Tune it in-game; it does not guarantee prevention of every lockup.

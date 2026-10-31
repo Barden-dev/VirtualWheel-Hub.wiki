@@ -14,7 +14,8 @@ Both editions use the Avalonia interface on Windows and Linux. Downloadable arch
 | Unified game and telemetry-component preparation | No | Yes |
 | Telemetry ABS/TC and grip learning | No | Supported games |
 | Speed-sensitive steering and menu behavior | No | With required data |
-| Synthetic Trail Braking and telemetry audio | No | Yes |
+| Synthetic Trail Braking | Yes | Yes |
+| Game-data audio | No | Yes |
 | Common AC/ACC/EVO/LMU/AMS2 Proton helper in Linux archive | No | Yes; real acceptance pending |
 
 PRO does not supply telemetry for every detected game. Check the [[compatibility table|Game-Compatibility-and-Plugins]]. PRO access and development support: [Boosty](https://boosty.to/barden_dev).
