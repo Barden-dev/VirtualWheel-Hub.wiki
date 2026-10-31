@@ -12,17 +12,9 @@ It uses the hub's steering and brake input and is distinct from telemetry ABS. T
 
 ![Trail Braking has its own page under Controls.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/trail-braking-en.png)
 
-*Trail Braking has its own page under Controls.*
-
 ## Audio
 
 In **Controls → Audio**, set master level and the front/rear axle and TC channels. Audio makes slip and traction-control activity audible; live driving cues require supported telemetry. It is not physical wheel force feedback.
 
 Use audition to choose sound character, volume and available parameters. Audition uses a demonstration scenario without starting controls or capturing the mouse. If silent, check master level, channel mode and audio-device availability. Successful audition does not prove a game connection.
 ![Audio settings and audition controls use a separate demonstration signal.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/audio-en.png)
-
-*Audio settings and audition controls use a separate demonstration signal.*
-
----
-
-Screenshots show the current PRO interface in preview mode, without connected devices or a running game. Values are examples, not evidence of hardware or game compatibility. Some features are absent in Free.

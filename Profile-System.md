@@ -6,8 +6,6 @@ Select profiles in **Profiles**. A game profile supplies a baseline, a class pro
 
 ![Choose the profile context before editing controls or preparing a game.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/profiles-en.png)
 
-*Choose the profile context before editing controls or preparing a game.*
-
 ## Save and revert
 
 - The top bar identifies the profile being edited. **Save Profile** saves its changes.
@@ -19,7 +17,3 @@ Select profiles in **Profiles**. A game profile supplies a baseline, a class pro
 ## Share
 
 Use `.vwh` import/export and share codes in the interface. Check the destination context before importing and save edits you want to retain. User profiles live separately from the application; extracting an update should not require copying profiles into the program folder.
-
----
-
-Screenshots show the current PRO interface in preview mode, without connected devices or a running game. Values are examples, not evidence of hardware or game compatibility. Some features are absent in Free.

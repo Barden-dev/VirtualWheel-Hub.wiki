@@ -12,14 +12,10 @@ ABS and synthetic Trail Braking are mutually exclusive. Enabling Trail Braking d
 
 ![ABS settings and the Trail Braking note are grouped together.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/brake-helper-en.png)
 
-*ABS settings and the Trail Braking note are grouped together.*
-
 ## TC — throttle
 
 Open **Controls → Axis controls → Throttle** and scroll to TC. Wheelspin threshold sets when intervention begins; maximum throttle reduction limits the cut relative to pedal input, rather than setting a target throttle position. Cut and recovery rates set smoothness.
 ![TC is grouped with throttle and uses the same numeric-field layout.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/throttle-helper-en.png)
-
-*TC is grouped with throttle and uses the same numeric-field layout.*
 
 ## Menu behavior
 
@@ -30,11 +26,3 @@ On Dashboard, PRO can suspend controls and automatically release the cursor in g
 In **Settings → Game connection**, check telemetry freshness after loading a car. BeamNG OutGauge speed alone is insufficient for ABS/TC; use the full mod stream. Slip audio, speed-sensitive steering and menu behavior also depend on available data, but need different signals. Games do not all supply the same data.
 
 Grip learning and its cache relate to a particular car and conditions. After changing tires or physics, do not assume previous learning still fits. In **Settings → General**, cache management can reset the current car (ABS and TC), all ABS data, all TC data or the entire learning cache. Folder buttons open ABS, TC or the common cache directory for inspection. Resets require confirmation and cannot be undone.
-
----
-
-Screenshots show the current PRO interface in preview mode, without connected devices or a running game. Values are examples, not evidence of hardware or game compatibility. Some features are absent in Free.
-
-## AMS2 2.0
-
-See [[AMS2-Setup]] for coasting calibration and live status. TC audio is supported; lateral axle-slip audio is unavailable. Rolling calibration is separate from adaptive grip learning.

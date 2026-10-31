@@ -2,7 +2,7 @@
 
 **English** | [[Русский|RU-Home]]
 
-vWheel Hub turns mouse and keyboard input into a virtual game controller. Its Avalonia interface runs on Windows and Linux; downloadable archives include .NET.
+vWheel Hub turns mouse and keyboard input into a virtual game controller. Available on Windows and Linux (preview).
 
 Windows output uses vJoy; Linux uses uinput. Controller compatibility depends on the game and its axis bindings. Basic controls do not require telemetry.
 
@@ -22,10 +22,4 @@ The output monitor remains at the bottom, including while editing Settings. It s
 
 ![Dashboard: preparation and diagnostics before controls are started.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/dashboard-en.png)
 
-*Dashboard: preparation and diagnostics before controls are started.*
-
 Start with [[Getting Started|Getting-Started]], then check [[game compatibility|Game-Compatibility-and-Plugins]] or [[steering settings|Steering-Configuration]].
-
----
-
-Screenshots show the current PRO interface in preview mode, without connected devices or a running game. Values are examples, not evidence of hardware or game compatibility. Some features are absent in Free.

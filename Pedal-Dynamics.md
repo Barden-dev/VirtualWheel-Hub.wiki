@@ -14,18 +14,10 @@ A key is binary, while the hub changes axis output gradually. **Fast press bound
 
 ![Throttle: linearity, segment timing and the output curve.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/throttle-en.png)
 
-*Throttle: linearity, segment timing and the output curve.*
-
 ![Brake uses the same layout and units as throttle.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/brake-en.png)
-
-*Brake uses the same layout and units as throttle.*
 
 ## Helpers
 
 TC is below throttle settings; ABS is below brake settings. The note about ABS and Trail Braking appears beside ABS. These telemetry options are PRO features and unavailable for unsupported games. See [[telemetry helpers|Telemetry-Helpers]].
 
 Watch the bottom monitor, then verify the actual game bindings. Changing a boundary should not create revert arrows on neighboring settings whose values have not changed.
-
----
-
-Screenshots show the current PRO interface in preview mode, without connected devices or a running game. Values are examples, not evidence of hardware or game compatibility. Some features are absent in Free.

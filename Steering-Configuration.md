@@ -18,8 +18,6 @@ Use the slider or numeric box. The graph shows normalized response and the curre
 
 ![Steering: sensitivity above, linearity and response graph below.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/steering-en.png)
 
-*Steering: sensitivity above, linearity and response graph below.*
-
 ## Range and speed
 
 Steering lock clamping relates the global range to the current car's lock. Output-axis calibration lives in **Controls → Output Devices**. Avoid applying additional in-game nonlinearity on top of your hub curve unintentionally.
@@ -27,7 +25,3 @@ Steering lock clamping relates the global range to the current car's lock. Outpu
 Speed-sensitive steering requires supported telemetry and PRO. It does not replace baseline sensitivity when speed data is unavailable. Start linear and change one setting at a time, checking both monitor and game.
 
 Changes belong to the selected profile. Returning a setting to its saved value should clear its unsaved-change marker. See [[profiles|Profile-System]] for revert arrows and inheritance.
-
----
-
-Screenshots show the current PRO interface in preview mode, without connected devices or a running game. Values are examples, not evidence of hardware or game compatibility. Some features are absent in Free.
