@@ -47,3 +47,7 @@ Include build version/edition, OS (on Linux: distribution, Wayland/X11, Steam in
 ---
 
 Screenshots show the current PRO interface in preview mode, without connected devices or a running game. Values are examples, not evidence of hardware or game compatibility. Some features are absent in Free.
+
+## Controls pause when switching windows
+
+Dashboard → Switching windows independently configures pausing controls and releasing the cursor. Game menus is a separate PRO group that requires known menu telemetry. Turning off menu suspension does not disable the window-switching policy. After returning, release held bound keys when the status requests it.
