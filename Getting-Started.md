@@ -11,6 +11,10 @@
 
 ## 1. Extract and launch
 
+The interface includes English, Russian, German, Spanish, French and Brazilian Portuguese. Choose a language in the top-right menu or Settings → General.
+
+Dashboard lets you choose whether unlocking the cursor keeps all controls active, pauses mouse steering, or pauses all controls. These choices are separate from window-switching and PRO game-menu behavior.
+
 Extract the **entire** archive for your OS into a separate writable folder. Do not run from inside the ZIP or copy only the executable.
 
 **Windows:** open `vWheelHub.exe` as your normal user.
