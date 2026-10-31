@@ -1,56 +1,22 @@
-# ⭐ Free (Open Source) vs Pro Version
+# Free and PRO
 
-> 🌐 **Language / Язык:** **English** | [[Русский|RU-Free-vs-Pro]]
+**English** | [[Русский|RU-Free-vs-Pro]]
 
-**vWheel Hub** is developed under an open-core philosophy. The ultra-low latency mouse steering engine, keyboard steering modes, Schema V2 pedal physics, profile hierarchy, and diagnostic tooling are **100% Free and Open Source**. 
+Both editions use the Avalonia interface on Windows and Linux. Downloadable archives include .NET. Free is the no-cost edition distributed through [GitHub](https://github.com/Barden-dev/VirtualWheel-Hub); PRO is available through Boosty and adds telemetry and related features. Use and distribution are subject to LICENSE.
 
-Advanced telemetry-driven driving assistants, self-learning grip algorithms, auditory force feedback, and automated Steam plugin installation are available in the **Pro Version** for subscribers and supporters.
+| Capability | Free | PRO |
+| --- | --- | --- |
+| Mouse/keyboard, steering, throttle, brake and linearity | Yes | Yes |
+| Profiles, import/export, history and key bindings | Yes | Yes |
+| Windows vJoy, Linux uinput, monitor and diagnostics | Yes | Yes |
+| Game process detection | Yes | Yes |
+| LMU input compatibility (DirectInput Fallback) | Yes | Yes |
+| Unified game and telemetry-component preparation | No | Yes |
+| Telemetry ABS/TC and grip learning | No | Supported games |
+| Speed-sensitive steering and menu behavior | No | With required data |
+| Synthetic Trail Braking and telemetry audio | No | Yes |
+| Common AC/ACC/EVO/LMU/AMS2 Proton helper in Linux archive | No | Yes; real acceptance pending |
 
----
+PRO does not supply telemetry for every detected game. Check the [[compatibility table|Game-Compatibility-and-Plugins]]. PRO access and development support: [Boosty](https://boosty.to/barden_dev).
 
-## 📊 Comprehensive Feature Breakdown
-
-| Feature / Capability | Free (Open Source) | Pro Version (Boosty) |
-| :--- | :---: | :---: |
-| **High-Precision RawInput Mouse Steering (up to 1000 Hz)** | ✅ | ✅ |
-| **Keyboard Steering Mode (Ramp-up, ramp-down, snap to lock, center key)** | ✅ | ✅ |
-| **Schema V2 Gas & Brake Dynamics (Attack, Decay, Gamma, Turbo)** | ✅ | ✅ |
-| **Steering Non-Linearity (Gamma) & Dynamic Steering Lock Clamp** | ✅ | ✅ |
-| **3-Tier Profile Hierarchy (Game ➔ Class ➔ Car) with Real-Time Undo/Redo** | ✅ | ✅ |
-| **Profile Sharing (.vwh files & compact VWH1- Deflate Share Codes)** | ✅ | ✅ |
-| **vJoy Diagnostic & 1-Click CLI Auto-Configuration** | ✅ | ✅ |
-| **LMU Input Compatibility Fix (1-Click DirectInput Fallback for 1000 Hz)** | ✅ | ✅ |
-| **Process-Based Game Auto-Detection** | ✅ | ✅ |
-| **Dual Keybinding Customization & Real-Time Conflict Detection** | ✅ | ✅ |
-| **Output Monitor Bar with Draggable Calibration Markers** | ✅ | ✅ |
-| **Telemetry ABS Helper (Wheel Lockup Prevention & Rate Control)** | ❌ | ✅ |
-| **Smart Traction Control (TC Helper with Reactive Rate Control)** | ❌ | ✅ |
-| **Adaptive Grip Learning & UI Tools** | ❌ | ✅ |
-| **Speed-Sensitive Steering (Dynamic Sensitivity Scaling)** | ❌ | ✅ |
-| **Synthetic Trail Braking Engine** | ❌ | ✅ |
-| **Slip Audio Feedback (Understeer / Oversteer Auditory Cues)** | ❌ | ✅ |
-| **TC Audio Feedback (Wheelspin Auditory Cues)** | ❌ | ✅ |
-| **In-Menu Control Suspension** | ❌ | ✅ |
-| **Auto-Unlock Mouse Cursor in Menu** | ❌ | ✅ |
-| **Automated 1-Click Game Telemetry Plugin Installer** | ❌ | ✅ |
-| **Priority Feature Requests & Direct Discord VIP Support** | — | ❤️ Included |
-
----
-
-## 🚀 Why Upgrade to vWheel Hub Pro?
-
-1. **Self-Learning Grip Limits:** The **Adaptive Grip Learning** engine continuously learns the friction limits of every car on dry and wet tracks, modulating ABS and TC seamlessly to maximize cornering speed and prevent flat-spotting.
-2. **Auditory Force Feedback (FFB Substitute):** Since mouse steering lacks physical motorized force feedback, **Audio Slip Feedback** provides real-time sound cues the instant front tires scrub or rear tires begin sliding.
-3. **Seamless Menu Flow:** With **In-Menu Control Suspension** and **Auto-Unlock Mouse Cursor**, you never have to toggle keys to navigate garage setup screens or adjust aerodynamics.
-4. **1-Click Steam Telemetry Installer:** Automatically configures LMU, rFactor 2, and BeamNG.drive telemetry mods without manual file copying.
-5. **Support Ongoing Development:** Your subscription directly powers continuous updates, new simulator integrations, and ongoing optimization!
-
----
-
-## 🧡 How to Get vWheel Hub Pro
-
-Subscribe and download the latest Pro builds directly from our official Boosty page:
-
-👉 **[Get vWheel Hub Pro on Boosty](https://boosty.to/barden_dev)**
-
-Join our **[Discord Community](https://discord.gg/YQn5eh2vfc)** to link your subscriber role and access exclusive setups and support channels!
+PRO 2.0 is a supporter download: no activation keys, subscription checks or expiry lock in the received build. Access to future downloads follows the post/tier terms; Free remains public.

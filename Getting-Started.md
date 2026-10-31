@@ -1,115 +1,69 @@
-# 🚀 Getting Started & vJoy Setup
+# Getting started — Windows and Linux
 
-> 🌐 **Language / Язык:** **English** | [[Русский|RU-Getting-Started]]
+**English** | [[Русский|RU-Getting-Started]]
 
-This guide walks you through setting up **vWheel Hub** from scratch, installing the **vJoy** virtual joystick driver, configuring your first racing simulator, and understanding the diagnostic dashboard.
+## Requirements
 
----
+- Windows 10/11 x64 or a regular Linux x64 desktop. Ubuntu/Debian and Fedora are the primary Linux verification targets; other distributions depend on available capabilities.
+- Mouse, keyboard and a graphical session. Steam Deck/SteamOS are outside the current acceptance target.
+- Windows and Linux archives include .NET; no separate runtime installation is needed. Building from source requires the .NET 10 SDK.
+- Windows: the driver for your selected virtual controller. Linux: access to `/dev/uinput`, mouse/keyboard event devices under `/dev/input`, and native graphics/font libraries. Bundled .NET does not replace those libraries.
 
-## 📋 Prerequisites & System Requirements
+## 1. Extract and launch
 
-Before launching vWheel Hub, ensure your PC meets the following requirements:
+Extract the **entire** archive for your OS into a separate writable folder. Do not run from inside the ZIP or copy only the executable.
 
-| Component | Minimum / Recommended Requirement |
-| :--- | :--- |
-| **Operating System** | Windows 10 (64-bit, Version 1909+) or Windows 11 (64-bit) |
-| **Runtime Framework** | **Microsoft .NET 10 Desktop Runtime (x64)** — *Required to run the application*<br/>👉 [Download .NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) |
-| **Hardware Input** | Any standard Optical / Laser Mouse (1600–3200 DPI recommended) and Keyboard |
-| **Virtual Device Driver** | **vJoy Virtual Joystick Driver** (v2.1.9.1 or newer)<br/>👉 [Download vJoy Driver (GitHub Releases)](https://github.com/jshafer817/vJoy/releases) |
+**Windows:** open `vWheelHub.exe` as your normal user.
 
-> [!IMPORTANT]
-> **.NET 10 Desktop Runtime Requirement:** vWheel Hub is built natively on .NET 10. If you receive an error stating that the .NET Desktop Runtime is missing upon launching `vWheelHub.exe`, download and install the **.NET 10 Desktop Runtime (x64)** from Microsoft.
+**Linux:** open a terminal in the extracted folder:
 
----
-
-## 🛠️ Step 1: Install the vJoy Virtual Driver
-
-### What is vJoy?
-**vJoy** is an open-source Windows kernel-mode device driver that creates a virtual DirectInput game controller on your PC. Sim racing games detect this virtual device as a real physical racing wheel.
-
-1. Download the latest vJoy installer: 👉 **[Download vJoy Driver](https://github.com/jshafer817/vJoy/releases)**.
-2. Run the installer (`vJoySetup.exe`) and follow the setup wizard.
-3. If prompted by Windows Security regarding driver certificate verification, allow the installation.
-4. Restart your PC if prompted by the installer.
-
----
-
-## ⚡ Step 2: Launch vWheel Hub & 1-Click vJoy Auto-Configuration
-
-1. Extract the vWheel Hub distribution archive to a convenient location (e.g. `C:\Games\vWheelHub\` or `D:\Tools\vWheelHub\`).
-2. Launch `vWheelHub.exe`.
-3. Look at the **vJoy Diagnostic Card** located at the top of the **Dashboard** page.
-
-```mermaid
-flowchart TD
-    Start[Launch vWheel Hub] --> Diag[vJoy Diagnostic Check]
-    Diag -->|Green: Valid & Ready| Ready[Ready to Play!]
-    Diag -->|Red: Not Configured| Click[Click 'Auto-Configure vJoy']
-    Click --> Script[vWheel Hub Runs Internal CLI Fixer]
-    Script --> Ready
+```bash
+chmod +x ./vWheelHub ./app/vWheelHub
+./vWheelHub
 ```
 
-### Diagnostic States:
-* 🟢 **Green Status ("Valid / Ready"):** vJoy Device #1 is detected and properly configured with 3 analog axes (Steering, Gas, Brake) and virtual buttons (Gear Shifting). You are ready to drive!
-* 🔴 **Red / Warning Status ("Needs Configuration"):** If Device #1 is missing or lacks required axes, click the **"Auto-Configure vJoy"** button.
+Run without `sudo`. System changes request permission separately. For `Permission denied`, check the execute bit and whether the folder is on a `noexec` mount.
 
-### What does "Auto-Configure vJoy" do?
-vWheel Hub invokes the vJoy configuration utility in the background to:
-* Enable **Device #1**.
-* Allocate axes: **X** (Steering), **Y** (Gas / Throttle), and **Z / Rz** (Brake).
-* Configure at least 8 virtual buttons for Up/Down gear shifting and secondary actions.
-* Synchronize `vJoyInterface.dll` with your system library.
+## 2. Select a profile and prepare the game (PRO)
 
-> [!TIP]
-> You do **not** need to open the external `vJoyConf.exe` application manually — vWheel Hub handles everything automatically in 1 click!
+Automatic detection is on by default: launch the game and the hub selects its context. With unsaved edits it offers a switch. You can also choose the game profile manually in **Profiles**. On **Dashboard**, **Prepare game** appears when preparation is available for the current context. You do not need to start controls first. The button can be absent if configuration is already complete.
 
----
+The hub explains the required changes and asks for confirmation. On Windows it can download a verified installer for the selected driver and open its normal UAC installation flow. On Linux it can prepare uinput and access to selected input devices; ambiguous device lists require your choice. Another device must not silently replace a remembered selection.
 
-## 🎮 Step 3: In-Game Controller Configuration
+If a game needs to close, the hub asks first. After waiting for normal closure it may force termination, so save your session beforehand. You can defer a restart or session re-login; preparation progress is saved.
 
-Once vJoy is ready, configure your racing game to bind the virtual controller:
+![Prepare game is available before starting the hub; opening diagnostics is a separate action.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/dashboard-en.png)
 
-1. Launch your sim racing game (e.g. *Assetto Corsa Competizione*, *Assetto Corsa EVO*, *Le Mans Ultimate*, *BeamNG.drive*, *iRacing*, *Assetto Corsa*, etc.).
-2. Navigate to the game's **Options ➔ Controls / Input Settings**.
-3. Select **Wheel / Gamepad / DirectInput Device** (Choose `vJoy Device #1` or `vJoy Device`).
-4. Assign axes and buttons:
-   * **Steering:** Turn the virtual wheel (move your mouse horizontally or assign axis `X`).
-   * **Throttle / Gas:** Press your gas key (e.g. `W` or `LMB`) or assign axis `Y`.
-   * **Brake:** Press your brake key (e.g. `S` or `RMB`) or assign axis `Z` (or `Rz`).
-   * **Shift Up / Shift Down:** Assign virtual buttons (Button 1 & Button 2).
-5. In game settings:
-   * Set **Steering Deadzone to 0%**.
-   * Set **Steering Linearity / Gamma to 1.0 (Linear)**. *All smoothing, progressive curves, and non-linearity should be managed directly inside vWheel Hub for optimal response.*
+*Prepare game is available before starting the hub; opening diagnostics is a separate action.*
 
----
+## 3. Check the virtual device
 
-## 🏁 Step 4: Activating vWheel Hub & Mouse Cursor Controls
+**Open device diagnostics** only opens **Controls → Output Devices**. Press **Check device** to check. Probing does not install a driver or copy DLLs; repairs are separate, confirmed actions. The hub selects its configured vJoy output; do not assume device ID 1.
 
-1. In vWheel Hub, toggle the **"Is Active"** switch at the top to enable the processing engine.
-2. **Locking the Mouse:** Press your assigned **Toggle Mouse Lock** hotkey (default `End` or `Backspace`) to lock the mouse cursor inside the game window for steering.
-3. **Hold-to-Unlock Cursor:** Hold this key (e.g. assigned to a mouse side button or keyboard modifier) to temporarily free your mouse cursor and pause steering. Releasing the key immediately re-locks the cursor and resumes steering!
-4. **Auto-Unlock Mouse in Menu:** In supported games (ACC, AC EVO, LMU, rFactor 2, BeamNG), vWheel Hub detects when you are in the garage or pause menus and automatically releases the cursor, re-locking it when you return to the track.
-5. **Game-Exit Auto-Unlock:** If you close or exit your racing game, vWheel Hub automatically detects process termination and releases the mouse cursor immediately.
+In Free, use the available diagnostics and explicit output configuration tools; unified game preparation and telemetry are PRO features. Free has a separate LMU input-compatibility setting.
 
----
+![Device diagnostics: open the page, then run the probe explicitly.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/output-en.png)
 
-## 🔧 Step 5: Dashboard Diagnostic Cards
+*Device diagnostics: open the page, then run the probe explicitly.*
 
-The vWheel Hub **Dashboard** contains interactive diagnostic cards to keep your setup healthy:
+## 4. Launch the game and verify
 
-1. **vJoy Diagnostic Card:** Checks driver installation, DLL linkage, device acquisition, and axis mapping with 1-click repair.
-2. **LMU Input Compatibility Fix:** For *Le Mans Ultimate* players, applies the 1-click **DirectInput Fallback** fix (`"DirectInput Fallback": true`), eliminating input stuttering and unlocking full **1000 Hz** polling rate.
-3. **Telemetry Plugin Status:** Automatically detects Steam game installations (BeamNG, LMU, rFactor 2) and installs/verifies shared memory DLLs or Lua telemetry mods.
+Start hub controls and exercise steering, throttle and brake in the bottom monitor. Launch the game; **in-game axis and button assignments remain manual**. Select the virtual controller and bind steering, throttle, brake and gears. For an inverted axis, check both game and hub inversion settings.
+
+For AC, ACC, EVO and LMU on Linux, prepare when prompted, then launch from Steam normally and keep the hub open. The telemetry helper starts automatically. Initial acceptance targets a normal Steam installation; Flatpak Steam is unverified. See [[games and plugins|Game-Compatibility-and-Plugins]].
+
+Configured/waiting for game or data is normal before loading a car. Full readiness requires accessible controls, observed movement of all three axes and live telemetry from the same game. The monitor cannot prove your in-game assignments; verify them yourself.
+
+## Rollback and window startup
+
+**Rollback preparation** reverts tracked changes only when affected files have not changed since preparation. Later user edits are preserved; shared packages and drivers are not automatically uninstalled.
+
+**Settings → General** contains language and window behavior. Starting controls on app launch, starting minimized and tray options are separate and off by default. Startup does not capture the cursor. Without a usable tray the window remains on the taskbar. These options do not register OS-login autostart.
+
+![General settings: language and optional startup/window behavior.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/settings-en.png)
+
+*General settings: language and optional startup/window behavior.*
 
 ---
 
-## ⏭️ Next Steps
-
-Now that your hub is operational, learn how to customize and master your controls:
-
-* **[[🕹️ Game Compatibility & Plugin Setup|Game-Compatibility-and-Plugins]]**
-* **[[🎮 Configure Steering Sensitivity, Gamma & Keyboard Mode|Steering-Configuration]]**
-* **[[⚡ Customize Schema V2 Gas & Brake Pedal Physics|Pedal-Dynamics]]**
-* **[[📡 Enable Real-Time Telemetry Assists & Adaptive Grid Cache (Pro)|Telemetry-Helpers]]**
-* **[[🏎️ Fine-Tune Synthetic Trail Braking & Audio Slip Cues|Trail-Braking-and-Audio]]**
-* **[[📁 Organize Profiles with 3-Tier Hierarchy & Sharing|Profile-System]]**
+Screenshots show the current PRO interface in preview mode, without connected devices or a running game. Values are examples, not evidence of hardware or game compatibility. Some features are absent in Free.

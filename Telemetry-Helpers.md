@@ -1,88 +1,40 @@
-# 📡 Telemetry Helpers (ABS, Smart TC & Adaptive Grip Learning)
+# Telemetry helpers — ABS and TC
 
-> 🌐 **Language / Язык:** **English** | [[Русский|RU-Telemetry-Helpers]]
+**English** | [[Русский|RU-Telemetry-Helpers]]
 
-In modern sim racing titles, telemetry provides a high-speed data stream representing individual tire rotational speeds, vehicle velocity, and track conditions in real time.
+Telemetry helpers are PRO features and need a supported game integration. Unsupported simulators must not allow telemetry-dependent options to be enabled. A detected process alone does not supply wheel data.
 
-**vWheel Hub Pro** leverages live simulator telemetry to drive intelligent driver assist features: **Reactive Telemetry ABS**, **Smart Traction Control (TC)**, **Adaptive Grip Learning**, **Speed-Sensitive Steering**, and **In-Menu Control Suspension / Cursor Management**.
+## ABS — brake
 
----
+Open **Controls → Axis controls → Brake** and scroll to ABS. The helper reduces braking when wheel lock is detected. Threshold, cut/recovery rates and minimum speed set its response. This is the hub's external assist, not the car's built-in ABS switch.
 
-## 🛑 Telemetry ABS Helper (Anti-Lock Braking System)
+ABS and synthetic Trail Braking are mutually exclusive. Enabling Trail Braking disables ABS; the explanation sits beside the ABS toggle.
 
-When braking on mouse and keyboard without physical pedal force-feedback, it is easy to inadvertently lock up the front or rear tires, causing flat spots, understeer, and loss of directional control.
+![ABS settings and the Trail Braking note are grouped together.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/brake-helper-en.png)
 
-The **ABS Helper** monitors the rotational speeds of all 4 tires in real time. As soon as the system detects imminent tire lockup, it smoothly and rapidly modulates brake pressure to regain grip, simulating a real motorsport ABS system.
+*ABS settings and the Trail Braking note are grouped together.*
 
-### ABS Helper Parameters:
+## TC — throttle
 
-| Parameter | Default | Function |
-| :--- | :---: | :--- |
-| **Enable ABS Helper** | `false` | Toggles telemetry ABS intervention. *(Mutually exclusive with Synthetic Trail Braking).* |
-| **ABS Slip Threshold** | `0.10` (ACC/ACE: `0.14`, LMU: `0.05`) | The wheel slip percentage where ABS intervention triggers. |
-| **ABS Drop Amount** | `0.10` (10%) | Maximum percentage the brake pressure is allowed to drop during intervention (DropAmount) to prevent losing braking power. |
-| **ABS Cut Rate** | `25.0` | Speed of brake pressure drop when lockup is detected (CutRate). |
-| **ABS Recover Rate** | `2.0` – `3.0` | Speed at which brake pressure smoothly ramps back up once tires regain grip (RecoverRate). |
-| **ABS Min Speed** | `10.0 km/h` | Vehicle speed floor below which ABS is disabled, allowing full holding brake at a standstill or pit box. |
+Open **Controls → Axis controls → Throttle** and scroll to TC. Wheelspin threshold sets when intervention begins; maximum throttle reduction limits the cut relative to pedal input, rather than setting a target throttle position. Cut and recovery rates set smoothness.
+![TC is grouped with throttle and uses the same numeric-field layout.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/throttle-helper-en.png)
 
----
+*TC is grouped with throttle and uses the same numeric-field layout.*
 
-## ⚡ Smart Traction Control (TC Helper)
+## Menu behavior
 
-The **TC Helper** continuously monitors driven wheel slip when applying throttle. When accelerating hard on corner exits, over curbs, or in wet weather, the TC Helper smoothly reduces throttle output to prevent oversteer and maintain maximum forward acceleration.
+On Dashboard, PRO can suspend controls and automatically release the cursor in game menus when the integration supplies the required game-state data. These options are separate from the hold-to-unlock shortcut.
 
-### TC Helper Parameters:
+## Verify data first
 
-| Parameter | Default | Function |
-| :--- | :---: | :--- |
-| **Enable TC Helper** | `false` | Toggles telemetry traction control modulation. |
-| **TC Slip Threshold** | `0.05` (5%) | Tolerated wheelspin percentage before throttle modulation begins. |
-| **TC Drop Amount** | `0.15` (15%) | Maximum throttle reduction floor (DropAmount) to prevent engine cutouts. |
-| **TC Cut Rate** | `20.0` (ACC/ACE: `15.0`) | Speed of throttle cut upon detecting excessive wheelspin (CutRate). |
-| **TC Recover Rate** | `3.0` – `5.0` | Speed of throttle recovery once traction is re-established (RecoverRate). |
-| **TC Min Speed** | `5.0 km/h` | Speed floor below which launch wheelspin is permitted for standing starts. |
+In **Settings → Game connection**, check telemetry freshness after loading a car. BeamNG OutGauge speed alone is insufficient for ABS/TC; use the full mod stream. Slip audio, speed-sensitive steering and menu behavior also depend on available data, but need different signals. Games do not all supply the same data.
+
+Grip learning and its cache relate to a particular car and conditions. After changing tires or physics, do not assume previous learning still fits. In **Settings → General**, cache management can reset the current car (ABS and TC), all ABS data, all TC data or the entire learning cache. Folder buttons open ABS, TC or the common cache directory for inspection. Resets require confirmation and cannot be undone.
 
 ---
 
-## 🧠 Adaptive Grip Learning
+Screenshots show the current PRO interface in preview mode, without connected devices or a running game. Values are examples, not evidence of hardware or game compatibility. Some features are absent in Free.
 
-vWheel Hub features an adaptive grip learning engine that continuously analyzes your car's behavior on track and dynamically adapts to the true traction limits of each car across different speeds and steering angles.
+## AMS2 2.0
 
-### How It Works:
-* **Per-Car Profiles:** Learned grip data is stored independently for each vehicle model and class.
-* **Dry & Wet Weather Segregation:** The app automatically separates dry and wet track grip learning.
-* **Seamless Background Operation:** All updates are processed smoothly in the background without causing stutters during driving.
-
-### UI Cache Management Actions:
-On the **Telemetry Helpers** tab in vWheel Hub, three quick management tools are available:
-* **Reset Car:** Resets learned grip data for the currently active car model.
-* **Reset All:** Clears all saved adaptive grip data across all games and cars.
-* **Open Cache Folder:** Opens the local cache directory in Windows File Explorer.
-
----
-
-## 🏎️ Speed-Sensitive Steering
-
-At high straightaway speeds, tiny mouse twitches can make the car twitchy and unstable. Conversely, in slow hairpins, you require full steering agility.
-
-**Speed-Sensitive Steering** dynamically dampens mouse steering sensitivity at higher speeds, keeping the car composed on fast straights while maintaining responsiveness in slow corners.
-
-### Parameters:
-* **Speed Sens Min Speed (default `30.0 km/h`):** Speed where sensitivity reduction begins.
-* **Speed Sens Max Speed (default `200.0 km/h`):** Speed where maximum stability damping is reached.
-* **Speed Sens Min Multiplier (default `0.50`):** Sensitivity floor applied at high speed (e.g. `0.50` = 50% of baseline sensitivity).
-
----
-
-## ⏸️ In-Menu Control Suspension & Cursor Auto-Unlock
-
-* **In-Menu Control Suspension:** Automatically neutralizes throttle, brake, and gear shifting while inside pit menus, garage, or pause screens to prevent accidental inputs.
-* **Auto-Unlock Mouse Cursor in Menu:** Instantly frees the cursor in menus and automatically re-locks it when returning to track.
-
----
-
-## ⏭️ Next Steps
-
-* **[[⚡ Fine-Tune Schema V2 Pedal Attack & Decay Times|Pedal-Dynamics]]**
-* **[[🏎️ Enable Corner-Entry Synthetic Trail Braking|Trail-Braking-and-Audio]]**
-* **[[🕹️ Verify Game Telemetry & Plugin Status|Game-Compatibility-and-Plugins]]**
+See [[AMS2-Setup]] for coasting calibration and live status. TC audio is supported; lateral axle-slip audio is unavailable. Rolling calibration is separate from adaptive grip learning.
