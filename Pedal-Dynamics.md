@@ -2,7 +2,7 @@
 
 **English** | [[Русский|RU-Pedal-Dynamics]]
 
-Open **Controls → Axis controls → Throttle** or **Brake**. Timing fields show seconds; percentage fields show `%` with the value. Screenshot values illustrate one profile, not universal recommendations.
+Open **Controls → Axis controls → Throttle**, **Brake** or **Clutch**. Timing fields show seconds; percentage fields show `%` with the value. Screenshot values illustrate one profile, not universal recommendations.
 
 ## Pedal progression
 

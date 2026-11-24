@@ -14,7 +14,8 @@ Controls and telemetry are separate capabilities. You can bind the virtual contr
 | Forza Motorsport | Experimental UDP Data Out; last profile while waiting for car data | Process detection only |
 | BeamNG.drive | vWheel Hub mod; OutGauge fallback | Manual mod/UDP setup |
 | WRC Generations | Manual UDP configuration | Manual UDP configuration |
-| iRacing, Dirt Rally 2.0, EA WRC, RBR, Forza Horizon 4/5 | Process detection only | Process detection only |
+| iRacing | Live SDK telemetry (car detection, speed-sensitive steering, menu state; no ABS/TC) | Process detection only |
+| Dirt Rally 2.0, EA WRC, RBR, Forza Horizon 4/5 | Process detection only | Process detection only |
 
 rFactor 2 has no dedicated runtime telemetry integration in this version. LMU using the rFactor plugin format does not imply support for rFactor 2 itself. Free includes basic controls and process detection, without telemetry helpers.
 

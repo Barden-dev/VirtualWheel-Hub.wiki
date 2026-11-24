@@ -6,11 +6,10 @@ Both editions use the Avalonia interface on Windows and Linux. Downloadable arch
 
 | Capability | Free | PRO |
 | --- | --- | --- |
-| Mouse/keyboard, steering, throttle, brake and linearity | Yes | Yes |
+| Mouse/keyboard, steering, throttle, brake, clutch and linearity | Yes | Yes |
 | Profiles, import/export, history and key bindings | Yes | Yes |
 | Windows vJoy, Linux uinput, monitor and diagnostics | Yes | Yes |
 | Game process detection | Yes | Yes |
-| LMU input compatibility (DirectInput Fallback) | Yes | Yes |
 | Unified game and telemetry-component preparation | No | Yes |
 | Telemetry ABS/TC and grip learning | No | Supported games |
 | Speed-sensitive steering and menu behavior | No | With required data |
