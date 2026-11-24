@@ -7,13 +7,13 @@ Both editions use the Avalonia interface on Windows and Linux. Downloadable arch
 | Capability | Free | PRO |
 | --- | --- | --- |
 | Mouse/keyboard, steering, throttle, brake, clutch and linearity | Yes | Yes |
+| Synthetic Trail Braking | Yes | Yes |
 | Profiles, import/export, history and key bindings | Yes | Yes |
 | Windows vJoy, Linux uinput, monitor and diagnostics | Yes | Yes |
 | Game process detection | Yes | Yes |
 | Unified game and telemetry-component preparation | No | Yes |
 | Telemetry ABS/TC and grip learning | No | Supported games |
 | Speed-sensitive steering and menu behavior | No | With required data |
-| Synthetic Trail Braking | Yes | Yes |
 | Game-data audio | No | Yes |
 | Common AC/ACC/EVO/LMU/AMS2 Proton helper in Linux archive | No | Yes; real acceptance pending |
 
