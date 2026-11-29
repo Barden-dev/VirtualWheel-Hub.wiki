@@ -7,6 +7,7 @@ Both editions use the Avalonia interface on Windows and Linux. Downloadable arch
 | Capability | Free | PRO |
 | --- | --- | --- |
 | Mouse/keyboard, steering, throttle, brake, clutch and linearity | Yes | Yes |
+| Shifter, H-Shifter and truck gearbox templates | Yes | Yes |
 | Synthetic Trail Braking | Yes | Yes |
 | Profiles, import/export, history and key bindings | Yes | Yes |
 | Windows vJoy, Linux uinput, monitor and diagnostics | Yes | Yes |

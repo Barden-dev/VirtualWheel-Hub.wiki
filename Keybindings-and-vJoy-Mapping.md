@@ -16,7 +16,7 @@ Assign convenient hub-toggle and cursor-lock shortcuts. Hold-to-unlock lets you 
 
 ## Output axes
 
-Calibration and ranges live in **Controls → Output Devices**. vJoy uses X for steering, Y for throttle, Z for brake and Rz for clutch. Other modes may use different axis names. Assign game bindings separately; movement in the hub monitor only confirms hub output.
+Calibration and ranges live in **Controls → Output Devices**. vJoy uses X for steering, Y for throttle, Z for brake and Rz for clutch. Other modes may use different axis names. Sequential shifting uses reserved virtual buttons `B1` and `B2`; H-shifter gears and truck Range/Splitter automatically claim free buttons starting at `B3` (see [[Shifter and H-Gate|Shifter-and-H-Gate]]). Assign game bindings separately; movement in the hub monitor only confirms hub output.
 
 ---
 

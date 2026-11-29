@@ -10,7 +10,7 @@ Controls and telemetry are separate capabilities. You can bind the virtual contr
 | --- | --- | --- |
 | Assetto Corsa, ACC, AC EVO | Shared memory | Automatic preparation and common Proton helper; real acceptance pending |
 | Le Mans Ultimate | Shared-memory plugin; in-app preparation | Plugin preparation and automatic Proton helper; real-desktop acceptance pending |
-| AMS2 full/demo | Profiles, calibrated ABS/TC, TC audio, menu state and speed steering | Same through Proton helper; [[setup|AMS2-Setup]] |
+| AMS2 full/demo | Profiles, calibrated ABS/TC, TC audio, menu state and speed steering | Same through Proton helper; [[setup\|AMS2-Setup]] |
 | Forza Motorsport | Experimental UDP Data Out; last profile while waiting for car data | Process detection only |
 | BeamNG.drive | vWheel Hub mod; OutGauge fallback | Manual mod/UDP setup |
 | WRC Generations | Manual UDP configuration | Manual UDP configuration |

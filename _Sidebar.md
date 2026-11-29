@@ -6,6 +6,7 @@
 * **[[🕹️ Game Compatibility & Plugins|Game-Compatibility-and-Plugins]]**
 * **[[🎮 Steering Configuration|Steering-Configuration]]**
 * **[[⚡ Pedal Dynamics (Gas & Brake)|Pedal-Dynamics]]**
+* **[[⚙️ Shifter & H-Gate|Shifter-and-H-Gate]]**
 * **[[📡 Telemetry Helpers (ABS & TC)|Telemetry-Helpers]]**
 * **[[🏎️ Trail Braking & Audio Cues|Trail-Braking-and-Audio]]**
 * **[[📁 Profile Hierarchy & Sharing|Profile-System]]**
@@ -21,6 +22,7 @@
 * **[[🕹️ Поддерживаемые игры и плагины|RU-Game-Compatibility-and-Plugins]]**
 * **[[🎮 Настройка рулевого управления|RU-Steering-Configuration]]**
 * **[[⚡ Динамика педалей (Газ и Тормоз)|RU-Pedal-Dynamics]]**
+* **[[⚙️ КПП и H-Shifter|RU-Shifter-and-H-Gate]]**
 * **[[📡 Телеметрические ассистенты (ABS и TC)|RU-Telemetry-Helpers]]**
 * **[[🏎️ Trail Braking и звуковой фидбек|RU-Trail-Braking-and-Audio]]**
 * **[[📁 Иерархия профилей и экспорт|RU-Profile-System]]**

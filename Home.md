@@ -12,7 +12,7 @@ Windows output uses vJoy; Linux uses uinput. Controller compatibility depends on
 | --- | --- |
 | Dashboard | Hub status, game preparation, access to diagnostics and in-game menu behavior |
 | Profiles | Select game/class/car profiles, import and export |
-| Controls → Axis controls | Steering, throttle, brake and clutch; linearity and press/release timing |
+| Controls → Axis controls | Steering, throttle, brake, clutch and [[shifter / H-gate\|Shifter-and-H-Gate]]; linearity and press/release timing |
 | Controls | Trail Braking, key bindings, audio and output devices |
 | Settings → General | Language, application startup, window and tray behavior |
 | Settings → Game connection | Check the selected game's configuration, then view live telemetry below |
