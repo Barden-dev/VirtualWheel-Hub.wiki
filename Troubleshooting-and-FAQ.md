@@ -18,8 +18,6 @@ Open **Controls → Output Devices**, run the probe and use the offered explicit
 
 ![Run the probe explicitly before choosing a repair.](https://raw.githubusercontent.com/wiki/Barden-dev/VirtualWheel-Hub/images/output-en.png)
 
-*Run the probe explicitly before choosing a repair.*
-
 ## Preparation finished but telemetry is missing
 
 Configuration checks and process state are distinct from live data. Load a car, inspect freshness in **Settings → Game connection** and check [[game support|Game-Compatibility-and-Plugins]]. For AC/ACC/EVO/LMU Linux, keep the hub open, launch through normal Steam and check Protontricks availability. Flatpak Steam is unconfirmed. A helper in another Proton prefix cannot see the game's shared memory.
@@ -42,11 +40,8 @@ Check master level, channel mode/volume and audition. Audition does not confirm 
 
 ## What to report
 
-Include build version/edition, OS (on Linux: distribution, Wayland/X11, Steam installation type and Proton version), game/profile/output, reproduction steps, diagnostics and terminal error text. Do not include passwords or personal data. Check anti-cheat and league rules with the game/organizer; the hub cannot guarantee acceptance in every online mode.
+Include build version/edition, OS (on Linux: distribution, Wayland/X11, Steam installation type and Proton version), game/profile/output, reproduction steps, diagnostics and terminal error text. Do not include passwords or personal data. 
 
----
-
-Screenshots show the current PRO interface in preview mode, without connected devices or a running game. Values are examples, not evidence of hardware or game compatibility. Some features are absent in Free.
 
 ## Controls pause when switching windows
 
